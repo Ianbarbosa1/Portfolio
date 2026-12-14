@@ -5,7 +5,7 @@ export function Footer() {
     <>
       <img src={logo} alt="Ian barbosa" className="logo"/>
 
-      <p className="frase">Ian barbosa - 2025</p>
+      <p className="frase">Ian barbosa - 2026</p>
 
       <div className="linguagens">
         <a href="https://www.instagram.com/ian_16hallo/">

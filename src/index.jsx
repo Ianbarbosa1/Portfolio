@@ -20,6 +20,8 @@ import estrela from "./assets/estrela.svg";
 import fertem from "./assets/logos/fertem.png";
 import contabilPet from "./assets/logos/contabil pet.png";
 import inovar from "./assets/logos/bazar inovar.png"
+import sgw from "./assets/logos/sgw.png";
+
 
 function App() {
   return (
@@ -138,6 +140,13 @@ function App() {
             nome="Bazar Inovar"
             descricao="Sistema de sorteio integrado com o firebase"
             link="https://bazar-inovar.github.io/Sorteio-Bazar-Inovar/"
+          />
+
+          <Projetos
+            imagem={sgw}
+            nome="Sistema Gestão Web"
+            descricao="Sistema ERP Web fullstack não fiscal."
+            link="https://lnkd.in/p/d7tRbmtz"
           />
         </section>
       </main>
